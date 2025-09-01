@@ -1,0 +1,12 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+body {
+  margin: 0;
+}
+button:hover {
+  background: #2563eb;
+}
+button:active {
+  transform: scale(0.97);
+}
